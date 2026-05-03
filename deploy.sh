@@ -1,13 +1,13 @@
 #!/bin/bash
 
 # Deployment script for Indian Election Assistant to Google Cloud
-# Project ID: attempt1-495115
-# Account: aishorts457@gmail.com
+# Project ID: crucial-limiter-495216-n9
+# Account: promotion.enquiry09@gmail.com
 
 set -e  # Exit on error
 
 echo "🚀 Starting deployment to Google Cloud..."
-echo "Project ID: attempt1-495115"
+echo "Project ID: crucial-limiter-495216-n9"
 echo ""
 
 # Colors for output
@@ -28,14 +28,14 @@ echo -e "${GREEN}✓ gcloud CLI found${NC}"
 # Set the project
 echo ""
 echo "Setting Google Cloud project..."
-gcloud config set project attempt1-495115
+gcloud config set project crucial-limiter-495216-n9
 
 # Check if user is authenticated
 echo ""
 echo "Checking authentication..."
-if ! gcloud auth list --filter=status:ACTIVE --format="value(account)" | grep -q .; then
-    echo -e "${YELLOW}⚠ Not authenticated. Running authentication...${NC}"
-    gcloud auth login
+if ! gcloud auth list --filter=status:ACTIVE --format="value(account)" | grep -q "promotion.enquiry09@gmail.com"; then
+    echo -e "${YELLOW}⚠ Account promotion.enquiry09@gmail.com not active. Running authentication...${NC}"
+    gcloud auth login promotion.enquiry09@gmail.com
 fi
 
 echo -e "${GREEN}✓ Authenticated${NC}"
@@ -108,7 +108,7 @@ echo ""
 echo "Additional commands:"
 echo "  View logs:    gcloud app logs tail -s default"
 echo "  Open browser: gcloud app browse"
-echo "View in console: https://console.cloud.google.com/appengine?project=attempt1-495115"
+echo "View in console: https://console.cloud.google.com/appengine?project=crucial-limiter-495216-n9"
 echo ""
 echo -e "${YELLOW}⚠ Remember to update your Firebase configuration with the actual project details!${NC}"
 echo ""

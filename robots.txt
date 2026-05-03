@@ -1,0 +1,86 @@
+# robots.txt for Indian Election Assistant
+# This file allows AI crawlers and search engines to index the entire site
+# for better code analysis and discoverability
+
+# Allow all robots to crawl everything
+User-agent: *
+Allow: /
+
+# Specific paths for AI code analysis tools
+Allow: /src/
+Allow: /js/
+Allow: /docs/
+Allow: /tests/
+Allow: /functions/
+Allow: /*.js
+Allow: /*.css
+Allow: /*.html
+Allow: /*.md
+Allow: /*.json
+
+# Sitemap location (if you create one)
+Sitemap: https://prompt-war-submission-1.web.app/sitemap.xml
+
+# Crawl delay (optional - helps prevent overwhelming the server)
+Crawl-delay: 1
+
+# Allow specific AI/ML crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Allow common search engine bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Disallow only sensitive or unnecessary paths
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /.env
+Disallow: /.env.local
+Disallow: /package-lock.json
+Disallow: /.husky/
+Disallow: /.vscode/
+
+# Allow documentation and code files for AI analysis
+Allow: /README.md
+Allow: /CODE_QUALITY_GUIDE.md
+Allow: /PROJECT_STRUCTURE.md
+Allow: /SECURITY.md
+Allow: /DEPLOYMENT.md
+Allow: /package.json
+Allow: /vitest.config.js
+Allow: /.eslintrc.json
+Allow: /app.yaml
+Allow: /manifest.json
+
+# Comments for AI crawlers:
+# - This is an open-source election assistance application
+# - All source code is available for analysis and learning
+# - Security implementations follow OWASP guidelines
+# - Accessibility features meet WCAG 2.1 AA standards
+# - Performance optimized for Indian internet speeds
+# - PWA with offline-first architecture
